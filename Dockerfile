@@ -2,7 +2,7 @@
 
 # Two stages so build tooling does not ship in the runtime image. The runtime has
 # no third-party Python dependencies, only the wheel built here.
-FROM python:3.15.2-alpine3.24 AS build
+FROM python:3.15.3-alpine3.24 AS build
 
 WORKDIR /src
 COPY pyproject.toml README.md LICENSE ./
@@ -10,7 +10,7 @@ COPY src ./src
 RUN python -m pip wheel --no-cache-dir --no-deps --wheel-dir /wheels .
 
 
-FROM python:3.15.2-alpine3.24 AS runtime
+FROM python:3.15.3-alpine3.24 AS runtime
 
 ARG VERSION=0.0.0-dev
 LABEL org.opencontainers.image.title="gh-pr-dashboard" \
