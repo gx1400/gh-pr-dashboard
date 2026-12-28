@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/gx1400/gh-pr-dashboard/compare/v0.1.3...v0.1.4) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump python from 3.15.2-alpine3.24 to 3.15.3-alpine3.24 ([586c0d2](https://github.com/gx1400/gh-pr-dashboard/commit/586c0d29f7d4149d825dee784ade336917fde663))
+
 ## [0.1.3](https://github.com/gx1400/gh-pr-dashboard/compare/v0.1.2...v0.1.3) (2026-11-24)
 
 
